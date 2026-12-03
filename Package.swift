@@ -42,7 +42,7 @@ let package = Package(
         .trait(name: "MapLibreDeveloper"),
     ],
     dependencies: [
-        .package(url: "https://github.com/maplibre/maplibre-gl-native-distribution.git", from: "7.0.0"),
+        .package(url: "https://github.com/nmn28/maplibre-gl-native-distribution.git", from: "7.0.0"),
         // Macros
         .package(url: "https://github.com/swiftlang/swift-syntax.git", "509.0.0" ..< "603.0.0"),
         // Testing
