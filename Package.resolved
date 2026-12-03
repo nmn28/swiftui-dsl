@@ -1,10 +1,10 @@
 {
-  "originHash" : "437e6bf7763090dd919d1673cf119d00161447303c277db5d5a82ebebbfcdd22",
+  "originHash" : "9da62ec01d8c2beaa109ed6b5cec20c928a081df98d651c393022d11324daf8a",
   "pins" : [
     {
       "identity" : "maplibre-gl-native-distribution",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/maplibre/maplibre-gl-native-distribution.git",
+      "location" : "https://github.com/nmn28/maplibre-gl-native-distribution.git",
       "state" : {
         "revision" : "c2e6e6bd24efa037a8ab13463d8ad047b929eb9f",
         "version" : "7.0.0"
